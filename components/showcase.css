@@ -1,0 +1,84 @@
+.scroll-show .stage {
+  position: sticky;
+  top: 0;
+  height: 100svh;
+  min-height: 0;
+  overflow: clip;
+  isolation: isolate;
+  transition: none;
+  background-image: radial-gradient(ellipse at 50% 43%, #fff9 0%, transparent 57%),
+    radial-gradient(ellipse at 50% 65%, transparent 40%, #241e2727 100%);
+}
+.look-category {
+  border: 0;
+  border-radius: 99px;
+  background: #ffffff48;
+  padding: .45rem .8rem;
+  max-width: 100%;
+  font-size: .8rem;
+}
+.look-copy h2 {text-wrap: balance}
+.look-copy .pill {
+  border-radius: 99px;
+  padding: .6rem 1rem;
+  background: #f8f3e9;
+  color: #382b36;
+  border-color: transparent;
+  font-size: .86rem;
+}
+.film-frame {position: relative; height: 65svh; align-self: center}
+.film-frame::before {
+  content: "";
+  position: absolute;
+  inset: auto 25% 1%;
+  height: 6%;
+  border-radius: 50%;
+  background: #30242c40;
+  filter: blur(12px);
+}
+.film-layer {position: absolute; inset: 0; display: grid; place-items: center; transform-origin: 50% 60%}
+.film-layer img {
+  display: block;
+  width: 91%;
+  height: 87%;
+  object-fit: contain;
+  filter: drop-shadow(0 12px 10px #29232b30);
+  animation: garment-float 4.5s ease-in-out infinite alternate;
+}
+.film-layer img.long-piece {height: 100%}
+@keyframes garment-float {to {translate: 0 -7px}}
+.scroll-show .look-copy,.scroll-show .pricebox {z-index: 1}
+.price-detail del {display: block}
+.scroll-show .pricebox p {font-size: .87rem}
+.film-count {font-size:.8rem}
+.film-count span+span {display:flex;align-items:center;gap:5px}
+.show-next {
+  position: absolute;
+  right: 6vw;
+  bottom: 24px;
+  margin: 0;
+  text-align: center;
+  font-size: .77rem;
+}
+.show-next img {
+  display: block;
+  width: 78px;
+  height: 78px;
+  object-fit: contain;
+  padding: 8px;
+  margin: 0 auto 3px;
+  border: 1px solid #fff8;
+  border-radius: 50%;
+  background: var(--next-color);
+}
+@media(max-width:700px) {
+  .scroll-show .stage {grid-template-rows:minmax(140px,39svh) auto; padding-bottom:76px}
+  .scroll-show .film-frame {height:38svh}
+  .stage .look-copy h2 {font-size:clamp(1.15rem,4.8vw,1.65rem)}
+  .stage .film-count {left:5vw; gap:.45rem; bottom:15px}
+  .stage .all {left:50%;right:auto;bottom:38px;transform:translateX(-50%);white-space:nowrap}
+  .show-next {right:5vw;bottom:12px;font-size:.65rem}
+  .show-next img {width:39px;height:39px;padding:4px}
+}
+.film-layer img{position:absolute;inset:0;margin:auto;max-height:100%;max-width:100%;min-height:0;min-width:0}.scroll-show .film-frame{min-height:0;min-width:0}
+.film-count span:first-child{padding:.3rem .65rem;border:1px solid #30242c50;border-radius:999px;background:#fff4}

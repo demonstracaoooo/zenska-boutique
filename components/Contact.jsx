@@ -1,0 +1,4 @@
+'use client';
+import {useEffect,useState} from 'react';
+import shop from '../shop.json';
+export default function Contact(){const [ready,setReady]=useState(false);useEffect(()=>setReady(true),[]);return <form method="post" className="contactform" onSubmit={e=>{e.preventDefault();const d=new FormData(e.currentTarget);location.href='https://wa.me/'+shop.whatsapp+'?text='+encodeURIComponent(['Olá, ZENSKA!',...Array.from(d,([k,v])=>k+': '+v)].join('\n'))}}><h2>Fale com a boutique</h2>{['Nome','Contato','Assunto','Mensagem'].map(n=><label key={n}>{n}{n==='Mensagem'?<textarea required name={n}/>:<input required name={n}/>}</label>)}<p>Ao continuar, seus dados serão encaminhados ao WhatsApp para você revisar e enviar a mensagem.</p><button disabled={!ready} className="pill dark">Continuar no WhatsApp</button></form>}

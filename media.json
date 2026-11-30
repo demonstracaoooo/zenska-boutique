@@ -1,0 +1,156 @@
+[
+  {
+    "id": "vestido-salvia",
+    "name": "Vestido longo sálvia",
+    "price": null,
+    "originalPrice": null,
+    "category": "Vestidos",
+    "image": "/media/vestido-salvia.webp",
+    "color": "#a6b199",
+    "availability": "Consultar disponibilidade",
+    "verified": false
+  },
+  {
+    "id": "vestido-oliva",
+    "name": "Vestido Longo Canelado Manga Curta Com Franzidos E Fenda",
+    "price": 469,
+    "originalPrice": null,
+    "category": "Vestidos",
+    "image": "/media/vestido-oliva.webp",
+    "color": "#888769",
+    "availability": "Consultar disponibilidade",
+    "verified": true
+  },
+  {
+    "id": "blusa-acetinada",
+    "name": "Camisa acetinada preta",
+    "price": null,
+    "originalPrice": null,
+    "category": "Blusas",
+    "image": "/media/blusa-acetinada.webp",
+    "color": "#968d89",
+    "availability": "Consultar disponibilidade",
+    "verified": false
+  },
+  {
+    "id": "blusa-amarracao",
+    "name": "Blusa preta com amarração",
+    "price": null,
+    "originalPrice": null,
+    "category": "Blusas",
+    "image": "/media/blusa-amarracao.webp",
+    "color": "#968d89",
+    "availability": "Consultar disponibilidade",
+    "verified": false
+  },
+  {
+    "id": "regata-preta",
+    "name": "Regata de decote redondo",
+    "price": null,
+    "originalPrice": null,
+    "category": "Regatas",
+    "image": "/media/regata-preta.webp",
+    "color": "#a09a94",
+    "availability": "Consultar disponibilidade",
+    "verified": false
+  },
+  {
+    "id": "regata-marrom",
+    "name": "Regata de decote redondo",
+    "price": null,
+    "originalPrice": null,
+    "category": "Regatas",
+    "image": "/media/regata-marrom.webp",
+    "color": "#a69185",
+    "availability": "Consultar disponibilidade",
+    "verified": false
+  },
+  {
+    "id": "camisa-listras",
+    "name": "Camisa Solta Manga Longa Com Listras",
+    "price": 449,
+    "originalPrice": null,
+    "category": "Camisas",
+    "image": "/media/camisa-listras.webp",
+    "color": "#d6b2b6",
+    "availability": "Consultar disponibilidade",
+    "verified": true
+  },
+  {
+    "id": "body-oliva",
+    "name": "Body Justo Sem Manga",
+    "price": 229,
+    "originalPrice": null,
+    "category": "Bodies",
+    "image": "/media/body-oliva.webp",
+    "color": "#b1b29e",
+    "availability": "Consultar disponibilidade",
+    "verified": true
+  },
+  {
+    "id": "blusa-frente-unica",
+    "name": "Blusa marfim frente única",
+    "price": null,
+    "originalPrice": null,
+    "category": "Blusas",
+    "image": "/media/blusa-frente-unica.webp",
+    "color": "#ccc2b1",
+    "availability": "Consultar disponibilidade",
+    "verified": false
+  },
+  {
+    "id": "blusa-assimetrica",
+    "name": "Blusa assimétrica com franzidos",
+    "price": null,
+    "originalPrice": null,
+    "category": "Blusas",
+    "image": "/media/blusa-assimetrica.webp",
+    "color": "#b49e90",
+    "availability": "Consultar disponibilidade",
+    "verified": false
+  },
+  {
+    "id": "blusa-canelada",
+    "name": "Blusa coral de decote V",
+    "price": null,
+    "originalPrice": null,
+    "category": "Blusas",
+    "image": "/media/blusa-canelada.webp",
+    "color": "#c89887",
+    "availability": "Consultar disponibilidade",
+    "verified": false
+  },
+  {
+    "id": "blusa-listrada",
+    "name": "Blusa listrada de manga curta",
+    "price": null,
+    "originalPrice": null,
+    "category": "Blusas",
+    "image": "/media/blusa-listrada.webp",
+    "color": "#c6c0ad",
+    "availability": "Consultar disponibilidade",
+    "verified": false
+  },
+  {
+    "id": "blusa-gola",
+    "name": "Blusa branca de gola alta",
+    "price": null,
+    "originalPrice": null,
+    "category": "Blusas",
+    "image": "/media/blusa-gola.webp",
+    "color": "#c7c4bc",
+    "availability": "Consultar disponibilidade",
+    "verified": false
+  },
+  {
+    "id": "blusa-metal",
+    "name": "Blusa marfim com metal",
+    "price": null,
+    "originalPrice": null,
+    "category": "Blusas",
+    "image": "/media/blusa-metal.webp",
+    "color": "#c3b7a2",
+    "availability": "Consultar disponibilidade",
+    "verified": false
+  }
+]

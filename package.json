@@ -1,0 +1,1 @@
+{"name":"zenska","private":true,"scripts":{"dev":"next dev","build":"next build","start":"python -m http.server 3000 --bind 127.0.0.1 --directory out"},"dependencies":{"next":"^15.5.0","react":"^19.0.0","react-dom":"^19.0.0","gsap":"^3.13.0","lucide-react":"^0.468.0"}}
